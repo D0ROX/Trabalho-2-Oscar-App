@@ -1,0 +1,16 @@
+{
+  "name": "oscar-sistema-central",
+  "version": "1.0.0",
+  "description": "Sistema Central do Oscar App - API REST de login, token e votos",
+  "main": "server.js",
+  "scripts": {
+    "seed": "node seed.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

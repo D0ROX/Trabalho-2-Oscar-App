@@ -1,0 +1,46 @@
+### Requisições de teste (VS Code: extensão REST Client · IntelliJ/Android Studio: HTTP Client)
+### Antes: npm run seed && npm start   — senha de todos: oscar123
+
+@base = http://localhost:3000
+
+### 200 - login ok (ana ainda não votou)
+POST {{base}}/login
+Content-Type: application/json
+
+{ "login": "ana", "senha": "oscar123" }
+
+### 200 - carla já votou: votou=true e votos preenchidos
+POST {{base}}/login
+Content-Type: application/json
+
+{ "login": "carla", "senha": "oscar123" }
+
+### 400 - campos vazios
+POST {{base}}/login
+Content-Type: application/json
+
+{ "login": "  ", "senha": "" }
+
+### 401 - senha errada
+POST {{base}}/login
+Content-Type: application/json
+
+{ "login": "ana", "senha": "errada" }
+
+### 200 - voto (troque o token pelo que o login da ana devolveu)
+POST {{base}}/votos
+Content-Type: application/json
+
+{ "usuarioId": 1, "token": 42, "filmeId": "3", "diretorId": "5" }
+
+### 401 - token errado
+POST {{base}}/votos
+Content-Type: application/json
+
+{ "usuarioId": 2, "token": 999, "filmeId": "3", "diretorId": "5" }
+
+### 409 - repetir o voto da ana com o token certo
+POST {{base}}/votos
+Content-Type: application/json
+
+{ "usuarioId": 1, "token": 42, "filmeId": "1", "diretorId": "1" }
