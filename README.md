@@ -8,10 +8,10 @@ Aplicativo Android de votação do Oscar (filme e diretor) com autenticação, t
 
 | Nome | GRR |
 |---|---|
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| Danniel Eduardo Dorox | 20243721 |
+| Gabriel Silva Costa | 20242064 |
+| Murilo da Silva Santos | 20240992 |
+| Reinaldo Antônio Castellano Neto | 20241499 |
 
 ## Estrutura
 

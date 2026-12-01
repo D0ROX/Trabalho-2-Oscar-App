@@ -28,5 +28,22 @@
     <string name="voto_filme_registrado">Voto em %1$s registrado</string>
     <string name="erro_buscar_filmes">Erro ao buscar filmes. Tente novamente.</string>
     <string name="titulo_diretor">Votar Diretor</string>
+    <string name="voto_diretor_registrado">Voto em %1$s registrado</string>
+    <string name="erro_diretor_nao_selecionado">Selecione um diretor</string>
+    <string name="erro_buscar_diretores">Erro ao buscar diretores. Tente novamente.</string>
+
     <string name="titulo_confirmar">Confirmar Voto</string>
+    <string name="rotulo_filme_escolhido">Filme escolhido</string>
+    <string name="rotulo_diretor_escolhido">Diretor escolhido</string>
+    <string name="nenhum_filme_escolhido">Nenhum filme escolhido</string>
+    <string name="nenhum_diretor_escolhido">Nenhum diretor escolhido</string>
+    <string name="hint_token">Digite seu token</string>
+    <string name="erro_votos_incompletos">Escolha um filme e um diretor antes de confirmar</string>
+    <string name="erro_token_vazio">Informe o token</string>
+    <string name="erro_token_fora_do_intervalo">O token deve ser um número de 0 a 100</string>
+    <string name="erro_token_invalido">Token inválido. Confira o token exibido na tela de boas-vindas.</string>
+    <string name="erro_ja_votou">Você já votou. Não é possível votar novamente.</string>
+    <string name="titulo_voto_confirmado">Voto confirmado</string>
+    <string name="mensagem_voto_confirmado">Seus votos foram registrados com sucesso!</string>
+    <string name="titulo_erro_voto">Erro ao confirmar voto</string>
 </resources>
