@@ -21,6 +21,12 @@
     <string name="botao_sair">Sair</string>
 
     <string name="titulo_filmes">Votar Filme</string>
+    <string name="titulo_detalhe_filme">Detalhes do Filme</string>
+    <string name="descricao_poster">Pôster do filme</string>
+    <string name="genero_filme">Gênero: %1$s</string>
+    <string name="botao_votar">Votar</string>
+    <string name="voto_filme_registrado">Voto em %1$s registrado</string>
+    <string name="erro_buscar_filmes">Erro ao buscar filmes. Tente novamente.</string>
     <string name="titulo_diretor">Votar Diretor</string>
     <string name="titulo_confirmar">Confirmar Voto</string>
 </resources>

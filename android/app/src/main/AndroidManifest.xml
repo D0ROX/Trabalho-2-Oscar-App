@@ -32,6 +32,10 @@
             android:exported="false"
             android:screenOrientation="portrait" />
         <activity
+            android:name=".controller.DetalheFilmeActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
             android:name=".controller.DiretorActivity"
             android:exported="false"
             android:screenOrientation="portrait" />
