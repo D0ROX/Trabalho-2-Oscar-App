@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Oscar App</string>
+
+    <string name="titulo_login">Oscar App</string>
+    <string name="subtitulo_login">Entre para votar</string>
+    <string name="hint_login">Login</string>
+    <string name="hint_senha">Senha</string>
+    <string name="botao_entrar">Entrar</string>
+    <string name="erro_login_vazio">Informe o login</string>
+    <string name="erro_senha_vazia">Informe a senha</string>
+    <string name="erro_login_invalido">Login ou senha inválidos</string>
+    <string name="erro_conexao">Não foi possível conectar ao servidor. Verifique sua conexão e tente novamente.</string>
+
+    <string name="descricao_trofeu">Troféu do Oscar</string>
+    <string name="boas_vindas">Bem-vindo(a), %1$s!</string>
+    <string name="rotulo_token">Seu token de votação</string>
+    <string name="voto_ja_confirmado">Seu voto já foi confirmado</string>
+    <string name="botao_votar_filme">Votar Filme</string>
+    <string name="botao_votar_diretor">Votar Diretor</string>
+    <string name="botao_confirmar_voto">Confirmar Voto</string>
+    <string name="botao_sair">Sair</string>
+
+    <string name="titulo_filmes">Votar Filme</string>
+    <string name="titulo_diretor">Votar Diretor</string>
+    <string name="titulo_confirmar">Confirmar Voto</string>
+</resources>

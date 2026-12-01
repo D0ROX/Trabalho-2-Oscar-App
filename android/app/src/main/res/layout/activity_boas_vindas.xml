@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvBoasVindas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/ivTrofeu"
+                android:layout_width="wrap_content"
+                android:layout_height="260dp"
+                android:layout_marginTop="16dp"
+                android:adjustViewBounds="true"
+                android:contentDescription="@string/descricao_trofeu"
+                android:scaleType="fitCenter"
+                android:src="@drawable/trofeu_oscar" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/rotulo_token"
+                android:textSize="16sp" />
+
+            <EditText
+                android:id="@+id/etToken"
+                android:layout_width="120dp"
+                android:layout_height="wrap_content"
+                android:focusable="false"
+                android:gravity="center"
+                android:importantForAutofill="no"
+                android:inputType="none"
+                android:textColor="@color/dourado_escuro"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvStatusVoto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/voto_ja_confirmado"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/btnVotarFilme"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:onClick="votarFilme"
+                android:text="@string/botao_votar_filme" />
+
+            <Button
+                android:id="@+id/btnVotarDiretor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="votarDiretor"
+                android:text="@string/botao_votar_diretor" />
+
+            <Button
+                android:id="@+id/btnConfirmarVoto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="confirmarVoto"
+                android:text="@string/botao_confirmar_voto" />
+
+            <Button
+                android:id="@+id/btnSair"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:onClick="sair"
+                android:text="@string/botao_sair" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="320dp"
+    android:viewportWidth="100"
+    android:viewportHeight="200">
+
+    <path
+        android:fillColor="@color/dourado"
+        android:pathData="M50,8a9,10 0,1 1,-0.01 0z" />
+
+    <path
+        android:fillColor="@color/dourado"
+        android:pathData="M45,26 L55,26 L56,30 Q68,32 70,40 L69,62 Q66,72 60,76 L60,80 L40,80 L40,76 Q34,72 31,62 L30,40 Q32,32 44,30 Z" />
+
+    <path
+        android:fillColor="@color/dourado_escuro"
+        android:pathData="M33,56 Q50,64 67,56 L67,62 Q50,70 33,62 Z" />
+
+    <path
+        android:fillColor="@color/dourado"
+        android:pathData="M40,80 L60,80 L58,124 L53,138 L47,138 L42,124 Z" />
+    <path
+        android:fillColor="@color/dourado_escuro"
+        android:pathData="M49.4,82 L50.6,82 L50.6,136 L49.4,136 Z" />
+
+    <path
+        android:fillColor="@color/dourado_claro"
+        android:pathData="M48.5,40 L51.5,40 L51.5,132 L50,136 L48.5,132 Z" />
+    <path
+        android:fillColor="@color/dourado_claro"
+        android:pathData="M44,52 L56,52 L56,54.5 L44,54.5 Z" />
+
+    <path
+        android:fillColor="@color/dourado_escuro"
+        android:pathData="M38,138 L62,138 L64,146 L36,146 Z" />
+    <path
+        android:fillColor="@color/dourado"
+        android:pathData="M32,146 L68,146 L68,152 L32,152 Z" />
+
+    <path
+        android:fillColor="#FF2B2B2B"
+        android:pathData="M28,152 L72,152 L74,176 L26,176 Z" />
+    <path
+        android:fillColor="#FF1A1A1A"
+        android:pathData="M22,176 L78,176 L80,190 L20,190 Z" />
+    <path
+        android:fillColor="@color/dourado"
+        android:pathData="M36,160 L64,160 L64,168 L36,168 Z" />
+</vector>
